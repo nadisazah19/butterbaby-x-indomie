@@ -51,7 +51,7 @@ const msg=`Halo Butter Baby, saya mau pesan:\n\n${r}\n\nTotal: ${rp(tot())}\nNam
 const pick=now?"Sekarang":($("#jam").value||"Belum diatur");
 sessionStorage.setItem("bbOrder",JSON.stringify({code,wa:WA_NUMBER,name:n,total:tot(),pickup:pick,items:Object.entries(cart).map(([i,q])=>({name:by(i).name,qty:q,price:by(i).price}))}));
 // (opsional) event klik WhatsApp: fbq('track','Contact'); gtag('event','contact');
-window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
+window.open(`https://wa.me/6285893999716${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
 location.hash="#terima-kasih"};
 tabs();update();
 
