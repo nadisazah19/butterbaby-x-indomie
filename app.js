@@ -1,5 +1,5 @@
 /* ===== GANTI BAGIAN INI ===== */
-const WA_NUMBER = "6281234567890"; // format 62..., tanpa 0 dan tanpa +
+const WA_NUMBER = "6285123280468"; // format 62..., tanpa 0 dan tanpa +
 const MIN_ITEM = 1;               // minimal item per pesanan
 /* ============================ */
 // Gambar produk: simpan di images/menu/ sesuai nama file di bawah. Menu Buttermie = contoh, ubah sesuai konsepmu.
@@ -51,7 +51,7 @@ const msg=`Halo Butter Baby, saya mau pesan:\n\n${r}\n\nTotal: ${rp(tot())}\nNam
 const pick=now?"Sekarang":($("#jam").value||"Belum diatur");
 sessionStorage.setItem("bbOrder",JSON.stringify({code,wa:WA_NUMBER,name:n,total:tot(),pickup:pick,items:Object.entries(cart).map(([i,q])=>({name:by(i).name,qty:q,price:by(i).price}))}));
 // (opsional) event klik WhatsApp: fbq('track','Contact'); gtag('event','contact');
-window.open(`https://wa.me/625123280468/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
+window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
 location.hash="#terima-kasih"};
 tabs();update();
 
@@ -87,7 +87,7 @@ function renderTY(){
   o.items.forEach(i=>{h+=`<li><span>${i.name} x${i.qty}</span><b>${rp(i.price*i.qty)}</b></li>`});
   h+=`</ul><p class="tot"><span>Total</span><b>${rp(o.total)}</b></p><p>Atas nama: ${o.name} · Pickup: ${o.pickup}</p>`;
   $("#sumbox").innerHTML=h;
-  $("#waBtn").href="https://wa.me/625123280468/"+o.wa+"?text="+encodeURIComponent("Halo Butter Baby, saya mau konfirmasi pesanan "+o.code);
+  $("#waBtn").href="https://wa.me/"+o.wa+"?text="+encodeURIComponent("Halo Butter Baby, saya mau konfirmasi pesanan "+o.code);
   // EVENT KONVERSI: tempel fbq/gtag di sini (dijalankan saat halaman terima kasih tampil). Contoh: fbq('track','Lead',{content_ids:['BUTTERMIE']}); gtag('event','generate_lead',{transaction_id:o.code});
 }
 function route(){
