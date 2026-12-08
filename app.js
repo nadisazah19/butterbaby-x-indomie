@@ -87,7 +87,7 @@ function renderTY(){
   o.items.forEach(i=>{h+=`<li><span>${i.name} x${i.qty}</span><b>${rp(i.price*i.qty)}</b></li>`});
   h+=`</ul><p class="tot"><span>Total</span><b>${rp(o.total)}</b></p><p>Atas nama: ${o.name} · Pickup: ${o.pickup}</p>`;
   $("#sumbox").innerHTML=h;
-  $("#waBtn").href="https://wa.me/6285893999716"+o.wa+"?text="+encodeURIComponent("Halo Butter Baby, saya mau konfirmasi pesanan "+o.code);
+  $("#waBtn").href="https://wa.me/625123280468"+o.wa+"?text="+encodeURIComponent("Halo Butter Baby, saya mau konfirmasi pesanan "+o.code);
   // EVENT KONVERSI: tempel fbq/gtag di sini (dijalankan saat halaman terima kasih tampil). Contoh: fbq('track','Lead',{content_ids:['BUTTERMIE']}); gtag('event','generate_lead',{transaction_id:o.code});
 }
 function route(){
