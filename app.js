@@ -7,22 +7,6 @@ const MENU=[
 {id:"b1",cat:"Buttermie",tag:"Kolaborasi",name:"Buttermie Rendang",price:49000,img:"buttermie-original.png"},
 {id:"b2",cat:"Buttermie",tag:"Kolaborasi",name:"Buttermie Internet",price:44000,img:"buttermie-pistachio.png"},
 {id:"b3",cat:"Buttermie",tag:"Kolaborasi",name:"Buttermie Night Time Cravings",price:125000,img:"buttermie-choco.png"},
-{id:"d1",cat:"Donat",name:"Hazelnut Glaze",price:39000,img:"Huzelnut Glaze.png"},
-{id:"d2",cat:"Donat",name:"Chocolate Nebula",price:41000,img:"Chocolate Nebula.png"},
-{id:"d3",cat:"Donat",name:"BBG Donut",price:22000,img:"BBG Donut.png"},
-{id:"d4",cat:"Bundles",tag:"Best Seller",name:"Work Survival Box",price:401000,desc:"2x BBG + 2x Chocolate Nebula + 2x Milky Disco + 2x Vanilla Cheese Crunch + 2x Matcha Crunch + 2x Banana Crunch",img:"Work Survival Box.png"},
-{id:"d16",cat:"Bundles",tag:"Best Seller",name:"Box 3 + Iced Lychee Galaxy",price:127500,desc:"Any of your 3 favorite donuts + Iced Lychee Galaxy Jelly",img:"Box 3 + Iced Lychee Galaxy.png"},
-{id:"d5",cat:"Donat",name:"Chocolate Caramel Crunch",price:40000,img:"Chocolate Caramel Crunch.png"},
-{id:"d6",cat:"Donat",name:"Milky Disco Bun",price:35000,img:"Milky Disco Bun.png"},
-{id:"d7",cat:"Crunch",name:"Matcha Crunch",price:40000,img:"Matcha Crunch.png"},
-{id:"d8",cat:"Donat",name:"Banana Crunch",price:37000,img:"Banana Crunch.png"},
-{id:"d9",cat:"Crunch",name:"Vanila Crunch",price:39000,img:"Vanila Crunch.png"},
-{id:"d10",cat:"Crunch",name:"Bluberry Cheese",price:39000,img:"Bluberry Cheese.png"},
-{id:"d11",cat:"Donat",name:"Durian Glaze",price:49000,img:"Durian Glaze.png"},
-{id:"d12",cat:"Salt Bread",name:"Original Salt Bread",price:19000,img:"Original Salt Bread.png"},
-{id:"d14",cat:"Salt Bread",name:"Pandan Kaya Salt Bread",price:38000,img:"Pandan Kaya Salt Bread.png"},
-{id:"d15",cat:"Salt Bread",name:"Mochi Chocolate Salt Bread",price:33000,img:"Mochi Chocolate Salt Bread.png"},
-{id:"d13",cat:"Salt Bread",name:"Korean Garlic Mozarella Salt",price:38000,img:"Korean Garlic Mozarella Salt.png"},
 ];
 const cart={};let cat="Buttermie",now=true;
 const $=s=>document.querySelector(s),rp=n=>"Rp"+n.toLocaleString("id-ID"),by=id=>MENU.find(m=>m.id===id);
